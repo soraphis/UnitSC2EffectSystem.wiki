@@ -75,7 +75,3 @@ Well, the interesting part of this file is the Update and Apply method (barely 1
 the rest is used to make the field "Effects" serializable (see interface ISerializationCallbackReceiver and [this](http://answers.unity3d.com/questions/783456/solution-how-to-serialize-interfaces-generics-auto.html#answer-783561)). 
 
 
-
-
-
-

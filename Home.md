@@ -65,7 +65,7 @@ there is a class deriving from IEffectData, as we can see its fields hold pure d
 
    ExampleDamageEffect.cs > DamageEffect
 
-The class which derives from Effect needs two Attributes. The first one should be obvious [[CreateAssetMenu]](https://docs.unity3d.com/ScriptReference/CreateAssetMenuAttribute.html)
+The class which derives from Effect needs two Attributes. The first one should be obvious [\[CreateAssetMenu\]](https://docs.unity3d.com/ScriptReference/CreateAssetMenuAttribute.html)
 
 the second one is used in my above-mentioned propery drawer. [EffectData] has an attribute from type `Type`. Your ApplyEffect method should be able to handle all classes deriving from the type you put in there.
 
